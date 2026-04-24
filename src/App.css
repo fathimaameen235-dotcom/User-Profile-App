@@ -1,38 +1,75 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Page Background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #2b5876);
+  height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  color: white; /* ✅ ensures all default text is white */
+}
+
+/* Main Wrapper */
+.container {
+  text-align: center;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* Title */
+.title {
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 32px;
+  letter-spacing: 1px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Profile Card */
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  margin: auto;
+  color: #ffffff;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Input */
+input {
+  margin-top: 20px;
+  padding: 12px;
+  width: 260px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  text-align: center;
+  transition: 0.3s ease;
+  color: black;              /* ✅ typed text black */
+}
+
+/* Placeholder text (optional but clean) */
+input::placeholder {
+  color: #555;
+}
+
+/* Input Focus */
+input:focus {
+  box-shadow: 0 0 12px #00d4ff;
+  transform: scale(1.03);
+}
+
+/* Profile Text */
+.card p {
+  font-size: 18px;
+  margin-top: 10px;
+  opacity: 0.9;
+  color: white; /* ensure white */
 }
